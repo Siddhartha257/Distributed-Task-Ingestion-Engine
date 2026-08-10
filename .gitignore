@@ -1,0 +1,40 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment & Secrets (NEVER commit secrets to Git!)
+.env
+.env.local
+*.env
+
+# Storage & Uploaded Raw Documents
+storage/
+
+# Ignore PDF, PPTX, and extra Markdown files (except README.md and SYSTEM_OPTIMIZATIONS.md)
+*.pdf
+*.pptx
+*.docx
+*.xlsx
+*.md
+!README.md
+!SYSTEM_OPTIMIZATIONS.md
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.swp
+
+# IDE & OS Metadata
+.DS_Store
+.vscode/
+.idea/
